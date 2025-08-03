@@ -3,7 +3,7 @@ let intentos = 0;
 let listaNumerosSorteados = [];
 let numeroMaximo = 10;
 let cantidadIntentos = 4;
-
+//inicio de codigo 
 condicionesIniciales();
 //console.log(numeroSecreto);
 
@@ -20,18 +20,16 @@ if(numeroSecreto===numeroUsuario) {
         asignarTextoElemento('p',`Numero secreto es menor a ${numeroUsuario}`);
     }
     intentos++;
-    //si ya alcanzamos la cantidad maxima de intentos detener el juego
-/*if (intentos === cantidadIntentos) {
-        asignarTextoElemento('p',`Ya alcanzo la cantidad maxima de intentos : ${cantidadIntentos}`);
-        let respuesta = prompt('Deseas reiniicar el juego. digita S = SI o N = NO '); 
-        if ( respuesta = 'S') {
+    //si ya alcanzamos la cantidad maxima de intentos avisarle a usuario 
+    //dejar el juego listo para volver a empezar.
 
-            reiniciarJuego();
+    if (intentos === cantidadIntentos) {
+            alert(`Ya alcanzaste la cantidad máxima de intentos : ${cantidadIntentos}. el juego va a volver a empezar. `);
+            reiniciarJuego();        
+        } else {
+        limpiarCaja();
         }
-    } else {
-   limpiarCaja();
-    }*/
-   limpiarCaja();
+   //limpiarCaja();
 }
 return ;
 }
